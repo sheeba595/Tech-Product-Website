@@ -1,0 +1,168 @@
+#main-1 h1{
+    font-size:80px;
+    text-align: center;
+    padding: 30px;;
+}
+#images
+{
+    display: flex;
+    justify-content: space-evenly;
+}
+figure{
+    height: 320px;;
+    background-color: white;
+}
+
+#images img{
+    height: 300px;
+    box-shadow:2px 0px 10px lightgrey;
+    
+}
+figcaption{
+    font-size:22px;
+   text-align: center;
+   margin-top:5px;
+}
+#content-1
+{
+    text-transform: capitalize;
+    font-size:32px;
+    font-weight: 500;
+    line-height: 1.2;;
+    margin-top:100px;
+    padding: 30px;
+    text-align: center;
+}
+
+#main-2 h2{
+    font-size:35px;
+    text-align: center;
+    margin-top:100px;
+}
+.overlay{
+    margin-top:80px;
+}
+
+.product-wrapper {
+  display: flex;
+  align-items: center;
+  
+}
+
+/* Watch image */
+.product-img {
+  
+  z-index: 2;
+}
+
+/* Arrow banner */
+.arrow-box {
+  position: relative;
+  background: #ff8c1a;
+  width: 850px;
+  height: 300px;
+  color: #000;
+  /* margin-right: 30px;; */
+    box-shadow: 1px 5px 15px grey;
+ 
+}
+
+/* Arrow tip */
+.arrow-box::before {
+  content: "";
+  position: absolute;
+  left: -120px;
+  top: 0;
+  z-index:2;
+  border-top: 150px solid transparent;
+  border-bottom: 150px solid transparent;
+  border-right: 120px solid #ff8c1a;
+ }
+
+/* PERFECT CENTERING */
+.arrow-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 40px;
+  margin-bottom:90px;
+}
+
+/* Remove default margins */
+.arrow-content h2,
+.arrow-content p {
+  margin: 0;
+}
+
+/* Spacing + typography */
+.arrow-content h2 {
+  color: #fff;
+  font-size: 36px;
+  margin-bottom: 6px;
+}
+
+.arrow-content p {
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.navigation-2 .active{
+    color:white;
+     
+   
+    
+}
+
+.arrow-box::after {
+  content: "";
+  position: absolute;
+  left: -125px;
+  top: 5px;
+  z-index: 1;
+
+  border-top: 145px solid transparent;
+  border-bottom: 145px solid transparent;
+  border-right: 120px solid rgba(0, 0, 0, 0.2);
+}
+
+.footer .f1 img{
+  height: 100px;
+  width: 100px;;
+}
+.footer
+
+{
+  display: flex;
+  background: #eaff62;
+  padding: 30px;;
+  justify-content: space-evenly;
+}
+.f1{
+  line-height: 2.0;
+  
+}
+.f2 {
+  line-height:2.0;
+  font-size:22px;
+  font-weight: 500; 
+}
+.icons{
+   background: #eaff62;
+   height: 120px;;
+
+}
+.icons ul
+{
+  display: flex;;
+ /* margin-left:1600px; */
+ margin-left:1000px;
+ justify-content: flex-start;
+    gap:40px;
+   list-style-type: none;
+  
+}

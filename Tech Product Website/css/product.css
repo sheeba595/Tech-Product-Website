@@ -1,0 +1,51 @@
+
+.products
+{
+    margin-top:200px;
+    background-color: white;
+}
+
+h1
+{
+    font-size: 80px;;
+}
+
+.categories
+{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-auto-rows:1fr;
+     padding: 50px;;
+     margin-left:150px;
+     gap:25px;
+}
+.img87
+{
+    height: 300px;
+    width: 250px;;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.product{
+    height: 400px;
+    width: 250px;;
+ }
+ figcaption{
+    font-size:20px;
+    font-weight: 600;
+ }
+ .submit button
+ {
+    height: 35px;
+    width: 120px;
+    border:none;
+    color:white;
+    font-size:24px;
+    background-color: green;
+    border-radius: 10px;;
+ }
+ .fa-star,.fa-star-half
+ {
+    font-size:20px;
+    color:gold;
+ }

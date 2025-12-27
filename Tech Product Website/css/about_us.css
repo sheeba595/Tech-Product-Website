@@ -1,0 +1,62 @@
+.about-us
+{
+    margin-top:100px;
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+    padding: 30px;
+    margin-left:100px;
+}
+
+.about1
+{
+    
+    display: flex;
+height: 400px;
+padding: 30px;;
+text-align: justify;
+ width: 1200px;
+ background-color: violet;
+
+}
+.about2
+{
+   display: flex;
+height: 400px;
+padding: 30px;;
+text-align: justify;
+ width: 1200px;
+ background-color:#eaff62;;
+}
+.about3
+{
+   display: flex;
+height: 400px;
+padding: 30px;;
+text-align: justify;
+ width: 1200px;
+ background-color: burlywood;
+}
+.about-1,.about-2,.about-3
+{
+    padding: 20px;;
+}
+.about-us h2{
+    font-size:30px;
+    text-align:center;
+} 
+
+.about-us q,.about-us p{
+    font-size:30px;
+    line-height: 1.5;
+    padding:10px;;
+    margin-top:30px;
+}
+ 
+
+.about-img
+{
+    border-radius: 12px;;
+}
+
+ 
